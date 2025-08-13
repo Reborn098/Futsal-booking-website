@@ -1,0 +1,145 @@
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #f0f4f8, #e0f2fe);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.register-box {
+  background-color: white;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.register-heading {
+  font-size: 2rem;
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 1.5rem;
+}
+
+.register-input {
+  width: 100%;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  margin-bottom: 1.25rem;
+  transition: border 0.3s ease;
+}
+
+.register-input:focus {
+  border-color: #6366f1;
+  outline: none;
+}
+
+.password-wrapper {
+  position: relative;
+  margin-bottom: 1.25rem;
+}
+
+.password-wrapper .register-input {
+  padding-right: 2.5rem;
+  margin-bottom: 0;
+}
+
+.password-toggle-icon {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #6b7280;
+  user-select: none;
+  z-index: 10;
+}
+
+.register-button {
+  width: 100%;
+  padding: 0.9rem;
+  background-color: #4f46e5;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.register-button:hover {
+  background-color: #4338ca;
+}
+
+.register-button.clicked {
+  animation: press-down 0.2s ease;
+}
+
+@keyframes press-down {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.97);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.register-links {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.register-links a {
+  color: #06b6d4;
+  text-decoration: none;
+}
+
+.register-links a:hover {
+  text-decoration: underline;
+}
+
+.success-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background-color: #ecfdf5;
+  border: 1px solid #10b981;
+  color: #065f46;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+  animation: fadeSlideDown 0.4s ease;
+  text-align: center;
+}
+
+.success-box::before {
+  content: "✅";
+  font-size: 1.2rem;
+}
+
+/* Optional subtle entrance animation */
+@keyframes fadeSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

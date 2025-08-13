@@ -1,0 +1,35 @@
+.about-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  line-height: 1.6;
+  font-family: 'Arial', sans-serif;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.about-container h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.about-section {
+  margin-top: 30px;
+}
+
+.about-section h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.about-section ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.about-section li {
+  margin-bottom: 8px;
+  padding-left: 1em;
+}
